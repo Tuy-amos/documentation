@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Water Meter - Project Documentation</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    h1, h2, h3 {
+      color: #2c3e50;
+    }
+    h1 {
+      border-bottom: 2px solid #3498db;
+      padding-bottom: 10px;
+    }
+    ul {
+      margin-left: 20px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 10px;
+      margin-bottom: 20px;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+    th, td {
+      padding: 10px;
+      text-align: left;
+    }
+    code {
+      background-color: #eee;
+      padding: 2px 4px;
+      font-family: Consolas, monospace;
+    }
+    .section {
+      margin-bottom: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Smart Water Meter</h1>
+
+  <div class="section">
+    <h2>1. Title Page</h2>
+    <p><strong>Project Title:</strong> Smart Water Meter</p>
+    <p><strong>Prepared by:</strong> [GROUP NINE]</p>
+    <p><strong>Date:</strong> [Insert Date]</p>
+    <p><strong>NAME:</strong> [TUYIGIRE AMOS]</p>
+    <p><strong>NAME:</strong> [MANZI JACQUES]</p>
+  </div>
+
+  <div class="section">
+    <h2>2. Table of Contents</h2>
+    <ul>
+      <li>1. Title Page</li>
+      <li>2. Table of Contents</li>
+      <li>3. Introduction</li>
+      <li>4. Objectives</li>
+      <li>5. Tools & Technologies Used</li>
+      <li>6. Project Description</li>
+      <li>7. Challenges Faced</li>
+      <li>8. Results / Output</li>
+      <li>9. Conclusion</li>
+      
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>3. Introduction</h2>
+    <p>
+        <img src="water meter .jpg" alt=""><br>
+      Water is one of the most essential natural resources, yet its wastage continues to be a major issue. 
+      This project focuses on developing a <strong>Smart Water Meter</strong> that enables real-time monitoring of water usage and helps in reducing water wastage by promoting accountability and automation.
+    </p>
+    <p>
+      The goal is to design a system that not only records water consumption accurately but also notifies users of abnormal usage, leaks, or excessive consumption.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>4. Objectives</h2>
+    <ul>
+      <li>Develop a smart meter that records real-time water usage.</li>
+      <li>Send usage data to a cloud server for monitoring.</li>
+      <li>Provide alerts for overuse or leakage detection.</li>
+      <li>Display consumption data on a user-friendly dashboard.</li>
+      <li>Encourage water conservation through data-driven insights.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>5. Tools & Technologies Used</h2>
+    <table>
+      <tr>
+        <th>Tool / Technology</th>
+        <th>Purpose</th>
+      </tr>
+      <tr>
+        <td>Arduino / ESP32</td>
+        <td>Hardware controller for sensors</td>
+      </tr>
+      <tr>
+        <td>Flow Sensor (e.g., YF-S201)</td>
+        <td>To measure water flow</td>
+      </tr>
+      <tr>
+        <td>Wi-Fi Module</td>
+        <td>For data transmission to cloud</td>
+      </tr>
+      <tr>
+        <td>Github</td>
+        <td>Cloud data storage and visualization</td>
+      </tr>
+      <tr>
+        <td>Web/Mobile App</td>
+        <td>Display usage to users</td>
+      </tr>
+      <tr>
+        <td>Arduino IDE</td>
+        <td>Embedded programming</td>
+      </tr>
+      <tr>
+        <td>Python / JavaScript</td>
+        <td>Backend or data processing</td>
+      </tr>
+      <tr>
+        <td>HTML / CSS / JS</td>
+        <td>For dashboard or interface</td>
+      </tr><tr>
+        <td>water pressure sensor</td>
+        <td>For sense water force</td>
+      </tr>
+      <tr>
+        <td>3D printer</td>
+        <td>For printing enclosure</td>
+      </tr>
+      <tr>
+        <td>LED </td>
+        <td>For INDICATOR</td>
+      </tr>
+      <tr>
+        <td>MULTIMETER </td>
+        <td>For MEASURING CURRENT AND VOLTAGE AND RESISTANCE</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <h2>6. Project Description </h2>
+    <h3>Overview:</h3>
+    <p>
+      The Smart Water Meter system consists of a <strong>flow sensor</strong> connected to a <strong>microcontroller</strong> (e.g., ESP32). As water flows through the pipe, the sensor measures the volume and sends the data to the microcontroller, which then pushes the information to a cloud service using Wi-Fi.
+    </p>
+
+    <h3>Steps:</h3>
+    <ul>
+      <li><strong>Sensor Setup:</strong> Connect the water flow sensor to the ESP32 and calibrate it to measure liters per minute.</li>
+      <li><strong>Data Collection:</strong> Microcontroller reads water usage and converts pulses to volume measurements.</li>
+      <li><strong>Data Transmission:</strong> ESP32 sends data to Firebase or ThingSpeak in real time.</li>
+      <li><strong>Cloud Integration:</strong> Stores and visualizes the data; alerts are triggered if abnormal patterns are detected.</li>
+      <li><strong>User Dashboard:</strong> Displays daily/weekly/monthly usage and trends.</li>
+      <li><strong>Leakage Detection:</strong> Alerts if water flows continuously during idle periods.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>7. Challenges Faced</h2>
+    <ul>
+      <li><strong>Sensor Accuracy:</strong> Needed calibration due to inconsistent initial readings.</li>
+      <li><strong>Wi-Fi Connectivity:</strong> Occasional data loss due to unstable internet.</li>
+      <li><strong>Power Management:</strong> Ensuring reliable power supply for continuous operation.</li>
+      <li><strong>Real-time Alerts:</strong> Delays in notifications required optimization.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>8. Results / Output</h2>
+    <ul>
+      <li>Successfully monitored water usage in real time.</li>
+      <li>Dashboard displayed clear usage trends and analytics.</li>
+      <li>Alerts for overuse and leak detection worked reliably.</li>
+      <li>Users became more aware of their water consumption habits.</li>
+    </ul>
+    <p><em>You can include screenshots of your dashboard, graphs, or hardware setup here.</em></p>
+  </div>
+
+  <div class="section">
+    <h2>9. Conclusion</h2>
+    <p>
+      The Smart Water Meter project demonstrates how <strong>IoT technology</strong> can help solve real-world problems like water wastage. The system empowers users to make data-driven decisions and manage water usage more responsibly.
+    </p>
+    <p>
+      Future improvements could include integrating billing systems, developing mobile apps, and using AI for water usage prediction.
+    </p>
+  </div>
+
+</body>
+</html>
